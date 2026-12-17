@@ -34,6 +34,7 @@
 | [0486-predict-the-winner](https://github.com/vayugautam/LeetCode-/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/vayugautam/LeetCode-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vayugautam/LeetCode-/tree/master/0503-next-greater-element-ii) |
+| [0523-continuous-subarray-sum](https://github.com/vayugautam/LeetCode-/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/vayugautam/LeetCode-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vayugautam/LeetCode-/tree/master/0560-subarray-sum-equals-k) |
 | [0565-array-nesting](https://github.com/vayugautam/LeetCode-/tree/master/0565-array-nesting) |
@@ -173,6 +174,7 @@
 | [0202-happy-number](https://github.com/vayugautam/LeetCode-/tree/master/0202-happy-number) |
 | [0486-predict-the-winner](https://github.com/vayugautam/LeetCode-/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/vayugautam/LeetCode-/tree/master/0509-fibonacci-number) |
+| [0523-continuous-subarray-sum](https://github.com/vayugautam/LeetCode-/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vayugautam/LeetCode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0754-reach-a-number](https://github.com/vayugautam/LeetCode-/tree/master/0754-reach-a-number) |
 | [0836-rectangle-overlap](https://github.com/vayugautam/LeetCode-/tree/master/0836-rectangle-overlap) |
@@ -265,6 +267,7 @@
 | [0409-longest-palindrome](https://github.com/vayugautam/LeetCode-/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/vayugautam/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/vayugautam/LeetCode-/tree/master/0496-next-greater-element-i) |
+| [0523-continuous-subarray-sum](https://github.com/vayugautam/LeetCode-/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/vayugautam/LeetCode-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vayugautam/LeetCode-/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/vayugautam/LeetCode-/tree/master/0621-task-scheduler) |
@@ -329,6 +332,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/vayugautam/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/vayugautam/LeetCode-/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/vayugautam/LeetCode-/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/vayugautam/LeetCode-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vayugautam/LeetCode-/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/vayugautam/DSA/tree/master/0713-subarray-product-less-than-k) |
@@ -775,4 +779,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vayugautam/LeetCode-/tree/master/1201-ugly-number-iii) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/vayugautam/LeetCode-/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
