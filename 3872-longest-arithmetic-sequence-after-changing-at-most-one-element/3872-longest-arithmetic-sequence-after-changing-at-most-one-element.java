@@ -1,29 +1,37 @@
 class Solution {
     public int longestArithmetic(int[] nums) {
-        int n = nums.length, m = n + 1;
-        double[] d = new double[m];
-        d[0] = d[n] = Double.NaN;  // sentinels
-        for (int j = 1; j < n; j++)
-            d[j] = nums[j] - nums[j - 1];
+        int n = nums.length;
+        int[] left = new int[n];
+        int[] right = new int[n];
+        left[0] = 1;
+        left[1] = 2;
+        right[n - 1] = 1;
+        right[n - 2] = 2;
 
-        int[] left = new int[m], right = new int[m];
-        Arrays.fill(left, 1);
-        Arrays.fill(right, 1);
-        for (int j = 1; j < m; j++)
-            if (d[j] == d[j - 1])
-                left[j] = left[j - 1] + 1;
-        for (int j = m - 2; j >= 0; j--)
-            if (d[j] == d[j + 1])
-                right[j] = right[j + 1] + 1;
-
-        int ans = Arrays.stream(left).max().getAsInt() + 1;  // a run and one free difference
-        for (int j = 1; j < m - 2; j++) {
-            double s = d[j] + d[j + 1];  // j replaced: both difs become s / 2
-            int l = 2 * d[j - 1] == s ? left[j - 1] : 0;
-            int r = 2 * d[j + 2] == s ? right[j + 2] : 0;
-            ans = Math.max(ans, l + 2 + r);
+        for (int i = 2; i < n; i++) {
+            left[i] = nums[i] - nums[i - 1] == nums[i - 1] - nums[i - 2]
+                    ? left[i - 1] + 1 : 2;
+        }
+        for (int i = n - 3; i >= 0; i--) {
+            right[i] = nums[i + 1] - nums[i] == nums[i + 2] - nums[i + 1]
+                    ? right[i + 1] + 1 : 2;
         }
 
-        return Math.min(ans, n - 1) + 1;
+        int ans = 0;
+        for (int i = 0; i < n; i++) {
+            if (i > 0) ans = Math.max(ans, left[i - 1] + 1);
+            if (i < n - 1) ans = Math.max(ans, right[i + 1] + 1);
+            if (i == 0 || i == n - 1) continue;
+
+            int gap = nums[i + 1] - nums[i - 1];
+            if (gap % 2 != 0) continue;
+
+            int d = gap / 2;
+            int len = 3;
+            if (i > 1 && nums[i - 1] - nums[i - 2] == d) len += left[i - 1] - 1;
+            if (i < n - 2 && nums[i + 2] - nums[i + 1] == d) len += right[i + 1] - 1;
+            ans = Math.max(ans, len);
+        }
+        return ans;
     }
 }
