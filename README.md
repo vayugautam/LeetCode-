@@ -164,6 +164,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/vayugautam/LeetCode-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vayugautam/LeetCode-/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/vayugautam/LeetCode-/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vayugautam/LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vayugautam/LeetCode-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/vayugautam/LeetCode-/tree/master/3731-find-missing-elements) |
 | [3886-sum-of-sortable-integers](https://github.com/vayugautam/LeetCode-/tree/master/3886-sum-of-sortable-integers) |
@@ -293,6 +294,7 @@
 | [3471-find-the-largest-almost-missing-integer](https://github.com/vayugautam/LeetCode-/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vayugautam/LeetCode-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/vayugautam/LeetCode-/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vayugautam/LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/vayugautam/LeetCode-/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vayugautam/LeetCode-/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/vayugautam/LeetCode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -326,6 +328,7 @@
 | [0621-task-scheduler](https://github.com/vayugautam/LeetCode-/tree/master/0621-task-scheduler) |
 | [2029-stone-game-ix](https://github.com/vayugautam/LeetCode-/tree/master/2029-stone-game-ix) |
 | [3312-sorted-gcd-pair-queries](https://github.com/vayugautam/LeetCode-/tree/master/3312-sorted-gcd-pair-queries) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vayugautam/LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/vayugautam/LeetCode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/vayugautam/DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Prefix Sum
@@ -432,6 +435,7 @@
 | [3499-maximize-active-section-with-trade-i](https://github.com/vayugautam/LeetCode-/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/vayugautam/LeetCode-/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vayugautam/LeetCode-/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vayugautam/LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/vayugautam/LeetCode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/vayugautam/LeetCode-/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/vayugautam/LeetCode-/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -475,6 +479,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vayugautam/LeetCode-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/vayugautam/LeetCode-/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/vayugautam/LeetCode-/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vayugautam/LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/vayugautam/LeetCode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vayugautam/LeetCode-/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Breadth-First Search
