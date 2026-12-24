@@ -487,6 +487,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/vayugautam/LeetCode-/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/vayugautam/LeetCode-/tree/master/0301-remove-invalid-parentheses) |
+| [0547-number-of-provinces](https://github.com/vayugautam/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vayugautam/LeetCode-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0994-rotting-oranges](https://github.com/vayugautam/LeetCode-/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/vayugautam/LeetCode-/tree/master/1096-brace-expansion-ii) |
@@ -502,6 +503,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vayugautam/LeetCode-/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/vayugautam/LeetCode-/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/vayugautam/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/vayugautam/LeetCode-/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/vayugautam/LeetCode-/tree/master/2685-count-the-number-of-complete-components) |
@@ -533,6 +535,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/vayugautam/LeetCode-/tree/master/0547-number-of-provinces) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/vayugautam/LeetCode-/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/vayugautam/LeetCode-/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/vayugautam/LeetCode-/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -553,6 +556,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/vayugautam/LeetCode-/tree/master/0100-same-tree) |
 | [0337-house-robber-iii](https://github.com/vayugautam/LeetCode-/tree/master/0337-house-robber-iii) |
+| [0547-number-of-provinces](https://github.com/vayugautam/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0565-array-nesting](https://github.com/vayugautam/LeetCode-/tree/master/0565-array-nesting) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vayugautam/LeetCode-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/vayugautam/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
