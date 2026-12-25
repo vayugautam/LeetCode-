@@ -14,15 +14,28 @@ class Solution {
         return count;
     }
     //dfs
-    public void dfs(int i,int j,char[][] grid,boolean[][] vis){
-        int m = grid.length,n=grid[0].length;
-        vis[i][j]=true;
-        if(i<m-1 && grid[i+1][j]=='1' && vis[i+1][j]==false) dfs(i+1,j,grid,vis);
-        if(i>0 && grid[i-1][j]=='1' && vis[i-1][j]==false) dfs(i-1,j,grid,vis);
-        if(j<n-1 && grid[i][j+1]=='1' && vis[i][j+1]==false) dfs(i,j+1,grid,vis);
-        if(j>0 && grid[i][j-1]=='1' && vis[i][j-1]==false) dfs(i,j-1,grid,vis);
-    }
+    public void dfs(int i, int j, char[][] grid, boolean[][] vis) {
+    int m = grid.length, n = grid[0].length;
 
+    vis[i][j] = true;
+
+    // Down
+    if(i < m-1 && grid[i+1][j] == '1' && !vis[i+1][j])
+        dfs(i+1, j, grid, vis);
+
+    // Up
+    if(i > 0 && grid[i-1][j] == '1' && !vis[i-1][j])
+        dfs(i-1, j, grid, vis);
+
+    // Right
+    if(j < n-1 && grid[i][j+1] == '1' && !vis[i][j+1])
+        dfs(i, j+1, grid, vis);
+
+    // Left
+    if(j > 0 && grid[i][j-1] == '1' && !vis[i][j-1])
+        dfs(i, j-1, grid, vis);
+    }
+    //bfs
     class Pair{
         int row;
         int col;
