@@ -179,6 +179,7 @@
 | [0509-fibonacci-number](https://github.com/vayugautam/LeetCode-/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/vayugautam/LeetCode-/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vayugautam/LeetCode-/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/vayugautam/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [0754-reach-a-number](https://github.com/vayugautam/LeetCode-/tree/master/0754-reach-a-number) |
 | [0836-rectangle-overlap](https://github.com/vayugautam/LeetCode-/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/vayugautam/LeetCode-/tree/master/0877-stone-game) |
@@ -491,6 +492,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/vayugautam/LeetCode-/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/vayugautam/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vayugautam/LeetCode-/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/vayugautam/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/vayugautam/LeetCode-/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/vayugautam/LeetCode-/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/vayugautam/LeetCode-/tree/master/1096-brace-expansion-ii) |
@@ -569,6 +571,7 @@
 | [0547-number-of-provinces](https://github.com/vayugautam/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0565-array-nesting](https://github.com/vayugautam/LeetCode-/tree/master/0565-array-nesting) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/vayugautam/LeetCode-/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/vayugautam/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/vayugautam/LeetCode-/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/vayugautam/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/vayugautam/LeetCode-/tree/master/1971-find-if-path-exists-in-graph) |
@@ -592,6 +595,7 @@
 | ------- |
 | [0136-single-number](https://github.com/vayugautam/LeetCode-/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/vayugautam/LeetCode-/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/vayugautam/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/vayugautam/LeetCode-/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vayugautam/LeetCode-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/vayugautam/LeetCode-/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
