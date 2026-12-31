@@ -76,6 +76,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vayugautam/LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/vayugautam/LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/vayugautam/LeetCode-/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vayugautam/LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vayugautam/LeetCode-/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vayugautam/LeetCode-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/vayugautam/LeetCode-/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -288,6 +289,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vayugautam/LeetCode-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vayugautam/LeetCode-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vayugautam/LeetCode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vayugautam/LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/vayugautam/LeetCode-/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vayugautam/LeetCode-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/vayugautam/LeetCode-/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -330,6 +332,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/vayugautam/LeetCode-/tree/master/0387-first-unique-character-in-a-string) |
 | [0621-task-scheduler](https://github.com/vayugautam/LeetCode-/tree/master/0621-task-scheduler) |
 | [2029-stone-game-ix](https://github.com/vayugautam/LeetCode-/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vayugautam/LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/vayugautam/LeetCode-/tree/master/3312-sorted-gcd-pair-queries) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vayugautam/LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/vayugautam/LeetCode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -425,6 +428,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vayugautam/LeetCode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1927-sum-game](https://github.com/vayugautam/LeetCode-/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vayugautam/LeetCode-/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vayugautam/LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vayugautam/LeetCode-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/vayugautam/LeetCode-/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vayugautam/LeetCode-/tree/master/2243-calculate-digit-sum-of-a-string) |
